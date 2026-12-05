@@ -1,0 +1,32 @@
+name: Wrong game data
+description: A system, faction, station, carrier or colony shows the wrong information.
+labels: ["type: data", "needs-triage"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: System / station / carrier
+      placeholder: "Sol, Abraham Lincoln"
+    validations:
+      required: true
+  - type: dropdown
+    id: app
+    attributes:
+      label: Where did you see it?
+      options:
+        - Desktop (Windows)
+        - iOS / iPadOS
+        - Web app (edh.tacops.io)
+  - type: textarea
+    id: shown
+    attributes:
+      label: What ED HUMINT shows
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What the game shows
+      description: A screenshot from the game is the best evidence. Include roughly when (UTC) you saw it.
+    validations:
+      required: true

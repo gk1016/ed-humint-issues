@@ -1,0 +1,51 @@
+name: Crash or freeze
+description: The app closed by itself, hung, or will not start.
+labels: ["type: crash", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Crashes are also reported automatically (no names, IPs or game text are sent), so the developer may already see it. A report here still helps: it says what you were doing.
+  - type: dropdown
+    id: app
+    attributes:
+      label: Which app?
+      options:
+        - Desktop (Windows)
+        - iOS / iPadOS
+        - Self-hosted server
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      placeholder: "0.1.0-beta.168"
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS and device
+      placeholder: "Windows 11 23H2"
+  - type: textarea
+    id: doing
+    attributes:
+      label: What were you doing when it crashed?
+    validations:
+      required: true
+  - type: dropdown
+    id: repeat
+    attributes:
+      label: Does it happen again if you repeat that?
+      options:
+        - "Yes, every time"
+        - Sometimes
+        - "No, only once"
+        - Haven't tried
+  - type: textarea
+    id: log
+    attributes:
+      label: Log excerpt (optional)
+      description: "Desktop: after a crash the log of the crashed run is %LOCALAPPDATA%\\ED HUMINT\\humint.prev.log. Paste the last 50 lines, with anything private removed."
+      render: text

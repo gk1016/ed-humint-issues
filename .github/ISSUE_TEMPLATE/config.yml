@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/gk1016/ed-humint-issues/security/advisories/new
+    about: Report privately. Please do not open a public issue for security problems.
+  - name: Report from inside the web app (signed in)
+    url: https://edh.tacops.io/feedback
+    about: Signed-in commanders can report straight from the app; the version is attached for you.
